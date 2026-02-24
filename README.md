@@ -61,5 +61,5 @@ From database design to API implementation and frontend integration, I handle th
 
 ## Contact
 
-Email: your@email.com  
-LinkedIn: your-linkedin-link
+Email: cunhamarshal@email.com  
+LinkedIn: www.linkedin.com/in/marcal-da-cunha-santos-castro-guterres-a8494423b
