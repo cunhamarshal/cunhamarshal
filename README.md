@@ -1,16 +1,65 @@
-## Hi there 👋
+<h1 align="center">Cunha Marshal</h1>
+<p align="center">
+Full-Stack Web Developer • Backend-Focused Engineer
+</p>
 
-<!--
-**cunhamarshal/cunhamarshal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build structured and maintainable web applications with a strong focus on backend development.
+
+From database design to API implementation and frontend integration, I handle the full development lifecycle with clear architecture and organized code.
+
+---
+
+## What I Do
+
+- Design database schemas and system structure  
+- Develop backend logic and RESTful APIs  
+- Implement authentication & authorization  
+- Build responsive user interfaces  
+- Maintain clean and readable codebases  
+
+---
+
+## Tech Stack
+
+### Backend
+- PHP  
+- Laravel  
+- CodeIgniter  
+- Node.js  
+- RESTful API Development  
+
+### Frontend
+- HTML  
+- CSS  
+- JavaScript  
+
+### Database
+- MySQL  
+- PostgreSQL  
+- Database Schema Design  
+- Query Optimization  
+
+### Tools & Practices
+- Git & GitHub  
+- MVC Architecture  
+- Version Control  
+- Clean Code Structure  
+
+---
+
+## Current Focus
+
+- Improving system design skills  
+- Writing scalable and maintainable backend code  
+- Applying best practices in modern web development  
+
+---
+
+## Contact
+
+Email: your@email.com  
+LinkedIn: your-linkedin-link
